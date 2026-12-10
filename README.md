@@ -1,17 +1,13 @@
-<div align="center">
+# Layla Virel Nova 人物資料
 
-# Layla Land
+## 対象
+
+創作作品 Auralis の架空の人物 Layla Virel Nova を扱うウェブサイトです。
 
 **Layla Virel Nova ("Pink Voltage") — AURALIS Character Fan Site**
 
 [English](#english) · [日本語](#日本語)
 
-</div>
-
-[![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=next.js)](https://nextjs.org)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript)](https://www.typescriptlang.org)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-06B6D4?style=flat-square&logo=tailwindcss)](https://tailwindcss.com)
-[![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)]()
 
 🌐 **Live**: [laylaland.netlify.app](https://laylaland.netlify.app)
 
@@ -39,13 +35,11 @@ Layla Land は EDU（Eternal Dominion Universe）のキャラクター **Layla V
 ### Quick Start
 
 ```bash
-git clone https://github.com/gentaron/laylaland.git && cd laylaland
 npm install
 npm run dev          # http://localhost:3000
 npm run build        # production build
 npm run start        # production server
 ```
-
 ### Tech Stack
 
 | Layer | Technology |
@@ -81,10 +75,9 @@ laylaland/
 ├── gallery/              # 25 Layla-themed images
 └── netlify.toml          # Netlify deploy config
 ```
-
 ### Story Source
 
-Layla のストーリーテキストは [gentaron/edutext](https://github.com/gentaron/edutext) から取得：
+Layla のストーリーテキストは [edutext](https://github.com/gentaron/edutext) から取得：
 - `LAYLA.txt` (English)
 - `LAYLA_JP.txt` (Japanese)
 
@@ -112,11 +105,11 @@ Layla Land is the character fan site for **Layla Virel Nova** ("Pink Voltage") f
 
 | Repo | Description |
 |------|-------------|
-| [gentaron/edu](https://github.com/gentaron/edu) | Main EDU application |
-| [gentaron/edutext](https://github.com/gentaron/edutext) | Story text files (LAYLA.txt source) |
-| [gentaron/image](https://github.com/gentaron/image) | Character artwork |
-| [gentaron/eurekaspace](https://github.com/gentaron/eurekaspace) | EDU encyclopedia site |
-| [gentaron/irisworlds](https://github.com/gentaron/irisworlds) | Iris character site |
+| [edu](https://github.com/gentaron/edu) | Main EDU application |
+| [edutext](https://github.com/gentaron/edutext) | Story text files (LAYLA.txt source) |
+| [image](https://github.com/gentaron/image) | Character artwork |
+| [eurekaspace](https://github.com/gentaron/eurekaspace) | EDU encyclopedia site |
+| [irisworlds](https://github.com/gentaron/irisworlds) | Iris character site |
 
 ## License
 
